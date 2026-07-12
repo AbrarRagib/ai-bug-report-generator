@@ -1,0 +1,9 @@
+checkout is broken!! on firefox windows production.
+1. add item to cart
+2. go to checkout
+3. enter card details
+4. click pay now
+it throws a 500 error and the order doesn't go through.
+expected: order confirmed and receipt shown.
+actual: 500 error page, card still gets charged though - big problem.
+v4.1.0
